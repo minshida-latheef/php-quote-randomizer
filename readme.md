@@ -32,28 +32,6 @@ php-random-quote-generator/
 
 
 
-\## Run Locally
-
-1\. Clone the repository:
-
-&#x20;  ```bash
-
-&#x20;  git clone https://github.com
-
-&#x20;  cd php-random-quote-generator
-
-&#x20;  ```
-
-2\. Start the built-in PHP development server:
-
-&#x20;  ```bash
-
-&#x20;  php -S localhost:8000
-
-&#x20;  ```
-
-3\. Open `http://localhost:8000` in your browser.
-
 
 
 
